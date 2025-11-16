@@ -1,0 +1,19 @@
+[8504:16532:1115/150314.715:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[8504:10168:1115/150314.829:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[8504:16532:1115/150314.883:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[8504:16532:1115/150320.109:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[8504:6172:1115/150324.451:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[8504:16532:1115/152520.563:ERROR:device_event_log_impl.cc(196)] [15:25:20.542] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Elemento não encontrado. (0x490)
+[8504:16532:1115/152520.893:ERROR:device_event_log_impl.cc(196)] [15:25:20.593] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: Não há mais dados disponíveis. (0x103)
+[5688:5100:1115/153132.003:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[8504:6172:1115/153142.535:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[5688:5100:1115/153345.577:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5688:5100:1115/153354.874:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[5688:5100:1115/154326.794:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[5688:5100:1115/154326.836:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[5688:5100:1115/154339.800:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[5688:5100:1115/155324.730:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5688:5100:1115/155324.771:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[5688:5100:1115/161013.193:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[8504:6172:1115/180000.785:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[8504:16532:1115/182536.696:ERROR:device_event_log_impl.cc(196)] [18:25:21.276] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Elemento não encontrado. (0x490)

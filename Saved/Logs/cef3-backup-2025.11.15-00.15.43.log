@@ -1,0 +1,16 @@
+[16480:5060:1114/192137.108:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[16480:13464:1114/192137.226:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[16480:5060:1114/192137.296:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[16480:5060:1114/192142.462:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[22040:5608:1114/192547.726:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[22040:5608:1114/192548.336:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[22040:5608:1114/192606.359:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[22040:5608:1114/192617.462:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[16480:5060:1114/193311.174:ERROR:device_event_log_impl.cc(196)] [19:33:10.954] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Elemento não encontrado. (0x490)
+[16480:5060:1114/193318.200:ERROR:device_event_log_impl.cc(196)] [19:33:18.178] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Elemento não encontrado. (0x490)
+[16480:5060:1114/193318.530:ERROR:device_event_log_impl.cc(196)] [19:33:18.214] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: Não há mais dados disponíveis. (0x103)
+[16480:5060:1114/193328.199:ERROR:device_event_log_impl.cc(196)] [19:33:28.174] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Elemento não encontrado. (0x490)
+[16480:5060:1114/202410.408:ERROR:device_event_log_impl.cc(196)] [20:24:10.385] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Elemento não encontrado. (0x490)
+[16480:5060:1114/202410.433:ERROR:device_event_log_impl.cc(196)] [20:24:10.416] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: Não há mais dados disponíveis. (0x103)
+[16480:5060:1114/202420.639:ERROR:device_event_log_impl.cc(196)] [20:24:20.339] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Elemento não encontrado. (0x490)
+[16480:5060:1114/211543.989:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
